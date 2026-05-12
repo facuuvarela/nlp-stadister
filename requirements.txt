@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+chardet
+spacy
+rapidfuzz
+scikit-learn
+plotly
+folium
+streamlit-folium
+networkx
+openpyxl
+fpdf2
+sentence-transformers
